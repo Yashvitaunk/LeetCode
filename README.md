@@ -39,6 +39,7 @@
 | [1652-defuse-the-bomb](https://github.com/Yashvitaunk/LeetCode/tree/master/1652-defuse-the-bomb) |
 | [1695-maximum-erasure-value](https://github.com/Yashvitaunk/LeetCode/tree/master/1695-maximum-erasure-value) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/Yashvitaunk/LeetCode/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
+| [1984-minimum-difference-between-highest-and-lowest-of-k-scores](https://github.com/Yashvitaunk/LeetCode/tree/master/1984-minimum-difference-between-highest-and-lowest-of-k-scores) |
 ## Two Pointers
 |  |
 | ------- |
@@ -162,6 +163,7 @@
 | [0611-valid-triangle-number](https://github.com/Yashvitaunk/LeetCode/tree/master/0611-valid-triangle-number) |
 | [0692-top-k-frequent-words](https://github.com/Yashvitaunk/LeetCode/tree/master/0692-top-k-frequent-words) |
 | [0881-boats-to-save-people](https://github.com/Yashvitaunk/LeetCode/tree/master/0881-boats-to-save-people) |
+| [1984-minimum-difference-between-highest-and-lowest-of-k-scores](https://github.com/Yashvitaunk/LeetCode/tree/master/1984-minimum-difference-between-highest-and-lowest-of-k-scores) |
 ## Sweep Line
 |  |
 | ------- |
@@ -217,6 +219,7 @@
 | [1652-defuse-the-bomb](https://github.com/Yashvitaunk/LeetCode/tree/master/1652-defuse-the-bomb) |
 | [1695-maximum-erasure-value](https://github.com/Yashvitaunk/LeetCode/tree/master/1695-maximum-erasure-value) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/Yashvitaunk/LeetCode/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
+| [1984-minimum-difference-between-highest-and-lowest-of-k-scores](https://github.com/Yashvitaunk/LeetCode/tree/master/1984-minimum-difference-between-highest-and-lowest-of-k-scores) |
 | [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/Yashvitaunk/LeetCode/tree/master/2379-minimum-recolors-to-get-k-consecutive-black-blocks) |
 ## Heap (Priority Queue)
 |  |
