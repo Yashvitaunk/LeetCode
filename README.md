@@ -93,6 +93,7 @@
 | ------- |
 | [0202-happy-number](https://github.com/Yashvitaunk/LeetCode/tree/master/0202-happy-number) |
 | [0509-fibonacci-number](https://github.com/Yashvitaunk/LeetCode/tree/master/0509-fibonacci-number) |
+| [2269-find-the-k-beauty-of-a-number](https://github.com/Yashvitaunk/LeetCode/tree/master/2269-find-the-k-beauty-of-a-number) |
 ## Linked List
 |  |
 | ------- |
@@ -186,6 +187,7 @@
 | [1209-remove-all-adjacent-duplicates-in-string-ii](https://github.com/Yashvitaunk/LeetCode/tree/master/1209-remove-all-adjacent-duplicates-in-string-ii) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Yashvitaunk/LeetCode/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/Yashvitaunk/LeetCode/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
+| [2269-find-the-k-beauty-of-a-number](https://github.com/Yashvitaunk/LeetCode/tree/master/2269-find-the-k-beauty-of-a-number) |
 | [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/Yashvitaunk/LeetCode/tree/master/2379-minimum-recolors-to-get-k-consecutive-black-blocks) |
 ## Monotonic Stack
 |  |
@@ -220,6 +222,7 @@
 | [1695-maximum-erasure-value](https://github.com/Yashvitaunk/LeetCode/tree/master/1695-maximum-erasure-value) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/Yashvitaunk/LeetCode/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 | [1984-minimum-difference-between-highest-and-lowest-of-k-scores](https://github.com/Yashvitaunk/LeetCode/tree/master/1984-minimum-difference-between-highest-and-lowest-of-k-scores) |
+| [2269-find-the-k-beauty-of-a-number](https://github.com/Yashvitaunk/LeetCode/tree/master/2269-find-the-k-beauty-of-a-number) |
 | [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/Yashvitaunk/LeetCode/tree/master/2379-minimum-recolors-to-get-k-consecutive-black-blocks) |
 ## Heap (Priority Queue)
 |  |
